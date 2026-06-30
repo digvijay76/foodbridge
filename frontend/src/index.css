@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* That's it! Your theme variables go below this line */
+@theme {
+  --color-primary-burgundy: #4A0E0E;
+  --color-bg-cream: #FFF9E5;
+  --color-accent-gold: #EBC06D;
+  
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}

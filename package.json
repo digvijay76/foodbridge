@@ -1,0 +1,40 @@
+{
+  "name": "foodbridge-backend",
+  "version": "1.0.0",
+  "description": "Backend service for FoodBridge, an intelligent food donation and logistics platform featuring asynchronous volunteer assignment, geospatial NGO matching, Redis caching, and real-time tracking.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "foodbridge",
+    "food-donation",
+    "nodejs",
+    "express",
+    "postgresql",
+    "postgis",
+    "redis",
+    "bullmq",
+    "socket.io",
+    "jwt",
+    "logistics"
+  ],
+  "author": "Digvijay Tadage",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "bullmq": "^5.71.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "node-cron": "^4.2.1",
+    "pg": "^8.20.0",
+    "redis": "^5.12.1",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
